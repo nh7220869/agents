@@ -1,0 +1,15 @@
+[project]
+name = "open-ai-sdk-offical"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "gradio>=5.47.0",
+    "openai>=1.109.1",
+    "openai-agents>=0.3.2",
+    "python-dotenv>=1.1.1",
+    "requests>=2.32.5",
+    "streamlit>=1.50.0",
+    "wikipedia>=1.4.0",
+]
